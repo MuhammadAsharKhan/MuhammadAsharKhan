@@ -27,7 +27,7 @@ Most of my work is permissions, payroll rules, audit trails, and the webhooks th
     </td>
     <td>
       <!-- TODO: replace the link below with your live CRM URL -->
-      <a href="https://muhammadasharkhan.vercel.app/#projects"><img src="assets/card-serverless-crm.svg" alt="Serverless CRM on Cloudflare Workers" width="100%"></a>
+      <a href="https://crm.muhammadashar.workers.dev/"><img src="assets/card-serverless-crm.svg" alt="Serverless CRM on Cloudflare Workers" width="100%"></a>
     </td>
   </tr>
   <tr>
