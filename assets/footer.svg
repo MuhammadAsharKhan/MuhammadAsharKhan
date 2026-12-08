@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="Got a brief? I reply within one business day.">
+<defs><linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+<rect x=".5" y=".5" width="839" height="149" rx="20" fill="#000" stroke="#1f1f1f"/>
+<text x="40" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="38" letter-spacing="-1.2" fill="#fafafa">Got a brief?</text>
+<text x="40" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#8f8f8f">Send a short note on what you are building.</text>
+<text x="40" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#8f8f8f">I reply within one business day.</text>
+<line x1="380" x2="730" y1="75" y2="75" stroke="#1d1d1d" stroke-dasharray="3 7"/>
+<g transform="translate(772 75)"><circle r="34" fill="none" stroke="#2a2a2a"/><circle r="22" fill="none" stroke="#2f2f2f"/><circle r="10" fill="none" stroke="#3a3a3a"/><circle r="2.5" fill="#fafafa"/>
+<circle r="10" fill="none" stroke="#fafafa" stroke-width="1.4"><animate attributeName="r" values="10;10;48;48" keyTimes="0;.3;.52;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0;0" keyTimes="0;.3;.52;1" dur="6s" repeatCount="indefinite"/></circle></g>
+<g><animateTransform attributeName="transform" type="translate" values="380 75;770 75;770 75" keyTimes="0;.3;1" calcMode="spline" keySplines=".25 0 .15 1;0 0 1 1" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;.04;.3;.62;.72;1" dur="6s" repeatCount="indefinite"/>
+<rect x="-110" y="-1" width="110" height="2" fill="url(#trail)"/>
+<path d="M-110 0L-121 -5.5M-110 0L-121 5.5M-101 0L-112 -5.5M-101 0L-112 5.5" stroke="#fafafa" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M0 0L-10 -5L-7 0L-10 5Z" fill="#fafafa"/></g>
+</svg>
