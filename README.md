@@ -35,7 +35,7 @@ Most of my work is permissions, payroll rules, audit trails, and the webhooks th
       <a href="https://kifayat.co"><img src="assets/card-kifayat.svg" alt="Kifayat — e-commerce platform, MERN backend" width="100%"></a>
     </td>
     <td>
-      <a href="https://muhammadasharkhan.vercel.app/#projects"><img src="assets/card-lead-engine.svg" alt="Lead Engine — B2B lead research and outreach" width="100%"></a>
+      <a href="https://github.com/MuhammadAsharKhan/Lead-Engine-Open"><img src="assets/card-lead-engine.svg" alt="Lead Engine — B2B lead research and outreach" width="100%"></a>
     </td>
   </tr>
 </table>
